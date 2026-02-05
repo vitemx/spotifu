@@ -1,0 +1,7 @@
+.playlistList {
+    border: 1px solid red;
+}
+
+.playlistList-container {
+    display: flex;
+}
